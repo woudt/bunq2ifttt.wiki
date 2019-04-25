@@ -9,5 +9,5 @@ Features are:
 More reading:
 - [[Security model|Security]] (IMPORTANT: READ THIS FIRST BEFORE INSTALLATION)
 - [[Installation instructions|Installation]]
-- Setup IFTTT
+- Configure IFTTT and bunq2IFTTT
 - Examples of applets
