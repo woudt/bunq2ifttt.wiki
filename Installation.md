@@ -73,10 +73,118 @@ And on macOS/Linux/Unix:
 
 ## Step 3. Check if you can run bunq2ifttt locally
 
-## Step 4. Install the Google Cloud SDK
+Now, in order to see if your python environment is installed correctly, run the following commands in your bunq2ifttt project directory:
 
-## Step 5. Create a google project
+`cd app
+python main.py`
+
+You should see something like:
+
+`(env) C:\Users\yourname\projects\bunq2ifttt>cd app
+(env) C:\Users\yourname\projects\bunq2ifttt\app>python main.py
+ * Serving Flask app "main" (lazy loading)
+ * Environment: production
+   WARNING: Do not use the development server in a production environment.
+   Use a production WSGI server instead.
+ * Debug mode: on
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 161-841-613
+ * Running on http://localhost:18000/ (Press CTRL+C to quit)`
+
+Now go with your webbrowser to http://localhost:18000/ and check if you see a bunq2ifttt logo and a box to enter a password. 
+
+If you do succeed, well done!
+If not, check you followed all the instructions correctly, google any error messages you get in any of the steps, or ask on bunq together!
+
+## Step 4. Create a google project
+
+In this installation instruction, we will assume you will deploy the solution to the google cloud. It is possible as well to run it yourself or with another cloud provider. See [TODO] for more information.
+
+To create a project, go to the following page and click on 'Create project': https://console.cloud.google.com/cloud-resource-manager
+
+[TODO: insert image]
+
+Choose any project name you like, but keep in mind that if the project name already exists, your project id - which will be used e.g. in the URL of your installation - will have six random digits appended to it.
+
+
+## Step 5. Install the Google Cloud SDK
+
+Please download and install the google cloud SDK for your platform from: https://cloud.google.com/sdk/
+
+The 'google init' command should run if you select the default options during installation, otherwise you can also run it manually:
+
+gcloud init
+
+This command first lets you login to your google account, and then let's you select a project. Choose the project you created in the previous step.
 
 ## Step 6. Install bunq2ifttt in the google appengine cloud
+
+Next, you need to create an App Engine application for your project. This is done through the following command:
+
+`gcloud app create --region europe-west2`
+
+This should give an output similar to:
+
+`You are creating an app for project [your-project-id].
+WARNING: Creating an App Engine application for a project is irreversible and the region
+cannot be changed. More information about regions is at
+<https://cloud.google.com/appengine/docs/locations>.
+
+Creating App Engine application in project [your-project-id] and region [europe-west2]....done.
+Success! The app is now created. Please use `gcloud app deploy` to deploy your first app.`
+
+Then to deploy the app, using the following two commands:
+gcloud app deploy app
+gcloud app deploy app/cron.yaml
+
+(Don't forget the second line, this cleans up the database periodically)
+
+The output should look something like:
+
+`(env) C:\Users\yourname\projects\bunq2iftttt>gcloud app deploy app
+Services to deploy:
+
+descriptor:      [C:\Users\yourname\projects\bunq2ifttt\app\app.yaml]
+source:          [C:\Users\yourname\projects\bunq2ifttt\app]
+target project:  [your-project-id]
+target service:  [default]
+target version:  [20190524t214247]
+target url:      [https://your-project-id.appspot.com]
+
+
+Do you want to continue (Y/n)?  y
+
+Beginning deployment of service [default]...
+#============================================================#
+#= Uploading 16 files to Google Cloud Storage               =#
+#============================================================#
+File upload done.
+Updating service [default]...done.
+Setting traffic split for service [default]...done.
+Deployed service [default] to [https://your-project-id.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s default
+
+To view your application in the web browser run:
+  $ gcloud app browse
+
+(env) C:\Users\yourname\projects\bunq2ifttt>gcloud app deploy app/cron.yaml
+Configurations to update:
+
+descriptor:      [C:\Users\yourname\projects\bunq2ifttt\app\cron.yaml]
+type:            [cron jobs]
+target project:  [your-project-id]
+
+
+Do you want to continue (Y/n)?  y
+
+Updating config [cron]...done.
+
+Cron jobs have been updated.
+
+Visit the Cloud Platform Console Task Queues page to view your queues and cron jobs.
+https://console.cloud.google.com/appengine/taskqueues/cron?project=your-project-id`
 
 ## Step 7. Check if it runs successfully
