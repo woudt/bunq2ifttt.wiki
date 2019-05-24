@@ -115,7 +115,7 @@ Please download and install the google cloud SDK for your platform from: https:/
 
 The 'google init' command should run if you select the default options during installation, otherwise you can also run it manually:
 
-gcloud init
+    gcloud init
 
 This command first lets you login to your google account, and then let's you select a project. Choose the project you created in the previous step.
 
@@ -123,19 +123,20 @@ This command first lets you login to your google account, and then let's you sel
 
 Next, you need to create an App Engine application for your project. This is done through the following command:
 
-`gcloud app create --region europe-west2`
+    gcloud app create --region europe-west2
 
 This should give an output similar to:
 
-`You are creating an app for project [your-project-id].
-WARNING: Creating an App Engine application for a project is irreversible and the region
-cannot be changed. More information about regions is at
-<https://cloud.google.com/appengine/docs/locations>.
+    You are creating an app for project [your-project-id].
+    WARNING: Creating an App Engine application for a project is irreversible and the region
+    cannot be changed. More information about regions is at
+    <https://cloud.google.com/appengine/docs/locations>.
 
-Creating App Engine application in project [your-project-id] and region [europe-west2]....done.
-Success! The app is now created. Please use `gcloud app deploy` to deploy your first app.`
+    Creating App Engine application in project [your-project-id] and region [europe-west2]....done.
+    Success! The app is now created. Please use `gcloud app deploy` to deploy your first app.`
 
 Then to deploy the app, using the following two commands:
+
     gcloud app deploy app
     gcloud app deploy app/cron.yaml
 
