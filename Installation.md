@@ -80,18 +80,18 @@ python main.py`
 
 You should see something like:
 
-`(env) C:\Users\yourname\projects\bunq2ifttt>cd app`
+    (env) C:\Users\yourname\projects\bunq2ifttt>cd app`
 
-`(env) C:\Users\yourname\projects\bunq2ifttt\app>python main.py`
- `* Serving Flask app "main" (lazy loading)`
- `* Environment: production`
-   `WARNING: Do not use the development server in a production environment.`
-   `Use a production WSGI server instead.`
- `* Debug mode: on`
- `* Restarting with stat`
- `* Debugger is active!`
- `* Debugger PIN: 161-841-613`
- `* Running on http://localhost:18000/ (Press CTRL+C to quit)`
+    (env) C:\Users\yourname\projects\bunq2ifttt\app>python main.py`
+     * Serving Flask app "main" (lazy loading)`
+     * Environment: production`
+       WARNING: Do not use the development server in a production environment.`
+       Use a production WSGI server instead.`
+     * Debug mode: on`
+     * Restarting with stat`
+     * Debugger is active!`
+     * Debugger PIN: 161-841-613`
+     * Running on http://localhost:18000/ (Press CTRL+C to quit)`
 
 Now go with your webbrowser to http://localhost:18000/ and check if you see a bunq2ifttt logo and a box to enter a password. 
 
