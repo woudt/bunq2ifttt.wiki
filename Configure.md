@@ -1,5 +1,6 @@
 Start with the following:
-- [[Base set-up]]
+- [[Configure IFTTT service]]
+- [[Configure bunq2ifttt]]
 
 Then set-up one or more of the following triggers and/or actions, depending your needs:
 - [[Configure mutation trigger]]
