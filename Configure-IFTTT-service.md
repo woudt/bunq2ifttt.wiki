@@ -1,6 +1,8 @@
-## 1. Prerequisite: an IFTTT account
+## 1. Prerequisites
 First of all, you need an account on https://ifttt.com .
 If you do not already have one, create it first by using the 'Sign up' link.
+
+Second, see [[Installation]] if you have not installed bunq2IFTTT yet. You will need the URL for your installation in the last step.
 
 ## 2. Enable the IFTTT platform
 Next, you need to setup a development organization on the IFTTT platform
@@ -33,5 +35,9 @@ See [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media
 Finally you need to configure the service URL and note the service key. Click on the API tab, which brings you to the General page, where you see two fields:
 
 See [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_api_general.png).
-- IFTTT API URL: fill in the URL of your installation of the bunq2IFTTT app. If you use google appengine, then your URL will look like https://yourprojectid.appspot.com (don't forget to use https:// not http:// !)
+- IFTTT API URL: fill in the URL of your installation of the bunq2IFTTT app. If you use google appengine, then your URL will look something like https://yourprojectid.appspot.com (don't forget to use https:// not http:// !)
 - Service Key: copy this key by clicking on it, you need it in the next step when you configure the bunq2IFTTT app
+
+## 4. Next step
+
+Go to [[Configure bunq2IFTTT]]
