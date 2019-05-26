@@ -35,6 +35,3 @@ Finally you need to configure the service URL and note the service key. Click on
 See [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_api_general.png).
 - IFTTT API URL: fill in the URL of your installation of the bunq2ifttt app. If you use google appengine, then your URL will look like https://yourprojectid.appspot.com (don't forget to use https:// not http:// !)
 - Service Key: copy this key by clicking on it, you need it in the next step when you configure bunq2ifttt
-
-
-## 4. Configure bunq2IFTTT
