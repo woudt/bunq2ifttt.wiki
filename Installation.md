@@ -196,3 +196,6 @@ The output should look something like:
 
 Finally, to check if it is working, go to https://your-project-id.appspot.com 
 (replacing 'your-project-id' with the one you chose when you created the project)
+
+The result should look something like:
+![bunq2ifttt login page](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/service_login.png)
