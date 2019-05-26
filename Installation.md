@@ -41,6 +41,7 @@ Sometimes python 2 and python 3 are installed, but python 2 is the default. In t
 
 If python3 is not the default: don't worry, you can easily circumvent this by using virtualenv.
 
+
 ## Step 2. Install a virtual environment
 
 It is good practice to install a separate python environment for each project, so any installed packages do not conflict with those of other projects. (Note, we use the built-in 'venv' package in python 3 here, feel free to use [Virtualenv]() instead)
@@ -71,6 +72,7 @@ And on macOS/Linux/Unix:
 
     (env) yourname@host:~/projects/bunq2ifttt $
 
+
 ## Step 3. Check if you can run bunq2ifttt locally
 
 Now, in order to see if your python environment is installed correctly, run the following commands in your bunq2ifttt project directory:
@@ -98,15 +100,16 @@ Now go with your webbrowser to http://localhost:18000/ and check if you see a bu
 If you do succeed, well done!
 If not, check you followed all the instructions correctly, google any error messages you get in any of the steps, or ask on bunq together!
 
+
 ## Step 4. Create a google project
 
 In this installation instruction, we will assume you will deploy the solution to the google cloud. It is possible as well to run it yourself or with another cloud provider. See [TODO] for more information.
 
 To create a project, go to the following page and click on 'Create project': https://console.cloud.google.com/cloud-resource-manager
 
-![Screenshot of the create project page](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/google_create_project.png)
-
 Choose any project name you like, but keep in mind that if the project name already exists, your project id - which will be used e.g. in the URL of your installation - will have six random digits appended to it.
+
+![Screenshot of the create project page](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/google_create_project.png)
 
 
 ## Step 5. Install the Google Cloud SDK
@@ -118,6 +121,7 @@ The 'google init' command should run if you select the default options during in
     gcloud init
 
 This command first lets you login to your google account, and then let's you select a project. Choose the project you created in the previous step.
+
 
 ## Step 6. Install bunq2ifttt in the google appengine cloud
 
@@ -186,6 +190,7 @@ The output should look something like:
 
     Visit the Cloud Platform Console Task Queues page to view your queues and cron jobs.
     https://console.cloud.google.com/appengine/taskqueues/cron?project=your-project-id`
+
 
 ## Step 7. Check if it runs successfully
 
