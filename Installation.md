@@ -104,7 +104,7 @@ In this installation instruction, we will assume you will deploy the solution to
 
 To create a project, go to the following page and click on 'Create project': https://console.cloud.google.com/cloud-resource-manager
 
-[TODO: insert image]
+![Screenshot of the create project page](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/google_create_project.png)
 
 Choose any project name you like, but keep in mind that if the project name already exists, your project id - which will be used e.g. in the URL of your installation - will have six random digits appended to it.
 
