@@ -244,3 +244,19 @@ You can add the following ingredients:
 | *Example:* | 123e4567-e89b-12d3-a456-426655440000 |
 
 ## 5. Applet templates
+
+These are completely optional. Here are some suggestions:
+
+Mobile push notifications:
+* Received {{Amount}} from {{CounterpartyAccount}}
+
+Short message:
+* Received {{Amount}} from {{CounterpartyAccount}}
+
+Long post:
+* **Post title:** bunq mutation
+* **Post body:** Created: {{CreatedAt}}<br>Type: {{Type}}<br>Account: {{Account}}<br>Amount: {{Amount}}<br>Balance after mutation: {{Balance}}<br>Counterparty account: {{CounterpartyAccount}}<br>Counterparty name: {{CounterpartyName}}<br>Description: {{Description}}
+
+Spreadsheet:
+* **Spreadsheet name:** bunq_mutations_{{Account}}
+* **Formatted row:** {{Account}}|||{{CreatedAt}}|||{{Date}}|||{{Type}}|||{{Amount}}|||{{Balance}}|||{{CounterpartyAccount}}|||{{CounterpartyName}}|||{{Description}}|||{{PaymentId}}
