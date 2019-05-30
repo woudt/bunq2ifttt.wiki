@@ -1,4 +1,4 @@
-# Installation instructions for bunq2ittt
+# Installation instructions for bunq2IFTTT
 
 ## Step 1. Install python
 
