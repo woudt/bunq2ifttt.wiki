@@ -38,7 +38,7 @@
 | | |
 | **Amount comparator** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_amount_comparator.png) ]** |
 | *Label:*                         | Amount comparator |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Amount value field |
 | *Key name:*                      | amount_comparator |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -51,7 +51,7 @@
 | | |
 | **Amount comparator 2** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_amount_comparator_2.png) ]** |
 | *Label:*                         | Amount comparator 2 |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Amount value 2 field |
 | *Key name:*                      | amount_comparator_2 |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -64,7 +64,7 @@
 | | |
 | **Balance comparator** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_balance_comparator.png) ]** |
 | *Label:*                         | Balance comparator |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Balance value field |
 | *Key name:*                      | balance_comparator |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -77,7 +77,7 @@
 | | |
 | **Balance comparator 2** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_balance_comparator_2.png) ]** |
 | *Label:*                         | Balance comparator 2 |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Balance value 2 field |
 | *Key name:*                      | balance_comparator_2 |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -90,7 +90,7 @@
 | | |
 | **Counterparty account comparator** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_counterparty_account_comparator.png) ]** |
 | *Label:*                         | Counterparty account comparator |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Counterparty account value field |
 | *Key name:*                      | counterparty_account_comparator |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -103,7 +103,7 @@
 | | |
 | **Counterparty account comparator 2** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_counterparty_account_comparator_2.png) ]** |
 | *Label:*                         | Counterparty account comparator 2 |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Counterparty account value 2 field |
 | *Key name:*                      | counterparty_account_comparator_2 |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -116,7 +116,7 @@
 | | |
 | **Counterparty name comparator** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_counterparty_name_comparator.png) ]** |
 | *Label:*                         | Counterparty name comparator |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Counterparty name value field |
 | *Key name:*                      | counterparty_name_comparator |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -129,7 +129,7 @@
 | | |
 | **Counterparty name comparator 2** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_counterparty_name_comparator_2.png) ]** |
 | *Label:*                         | Counterparty name comparator 2 |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Counterparty name value 2 field |
 | *Key name:*                      | counterparty_name_comparator_2 |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -142,7 +142,7 @@
 | | |
 | **Description comparator** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_description_comparator.png) ]** |
 | *Label:*                         | Description comparator |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Description value field |
 | *Key name:*                      | description_comparator |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
@@ -155,7 +155,7 @@
 | | |
 | **Description comparator 2** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_description_comparator_2.png) ]** |
 | *Label:*                         | Description comparator 2 |
-| *Description:*                   | Comparator for the next value field |
+| *Description:*                   | Comparator for the Description value 2 field |
 | *Key name:*                      | description_comparator_2 |
 | *Input type:*                    | Dropdown list |
 | *Data source for dropdown list:* | Retrieve list items for my service |
