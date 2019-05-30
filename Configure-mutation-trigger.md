@@ -248,10 +248,10 @@ You can add the following ingredients:
 These are completely optional. Here are some suggestions:
 
 Mobile push notifications:
-* Received `{{Amount}} from {{CounterpartyAccount}}`
+* `Transferred {{Amount}} from/to {{CounterpartyAccount}}`
 
 Short message:
-* Received `{{Amount}} from {{CounterpartyAccount}}`
+* `Transferred {{Amount}} from/to {{CounterpartyAccount}}`
 
 Long post:
 * **Post title:** `bunq mutation`
