@@ -1,6 +1,21 @@
+## Introduction
+
+This is a trigger that fires when a mutation is received. You can set many different filters to precisely select which transactions you want to receive.
+
 ## 1. Create new trigger
 
+In IFTTT platform, go to API -> Triggers and click on the New trigger button. You can then enter the following details:
+- **Name:** `bunq mutation` (can be changed to anything you like)
+- **Description:** `This trigger fires when bunq sends a mutation for a given account.` (can be changed to anything you like)
+- **Endpoint:** choose API and use `bunq_mutation` in the URL. Note: this must match exactly!
+
+See [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_create.png).
+
 ## 2. Trigger fields
+
+Once the trigger had been created, the first step is to define all trigger fields. 
+
+Below are all the possible trigger fields. You can add them all for maximum flexibility, but you can also add a subset.
 
 | Account | [ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_account.png) ] |
 |:---------------------------------|:------|
@@ -171,15 +186,15 @@
 ## 3. Verbiage
 
 It doesn't really matter what you put here. A suggestion is to use:
-- bunq account {{fields.account.label}} receives a {{fields.type.label}} mutation
+- `bunq account {{fields.account.label}} receives a {{fields.type.label}} mutation`
 
 ## 4. Ingredients
 
 By default there already is a 'CreatedAt' ingredient. 
 
-You can add the following ingredients:
+The following are all possible ingredients. You can add them all (highly suggested), but feel free to leave out ones you do not need.
 
-| Date| [ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_date.png) ] |
+| Date | [ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_date.png) ] |
 |:-----------|:------|
 | *Name:*    | Date |
 | *Slug:*    | date |
@@ -263,3 +278,6 @@ Spreadsheet:
 
 ## 6. FInally
 
+Once you are done, the result should look something like this [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_result.png)
+
+Go to API -> Endpoint tests and click on the 'Begin test' button. In case all results are green: congratulations, you configured the mutation trigger correctly! 
