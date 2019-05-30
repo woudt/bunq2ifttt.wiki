@@ -148,7 +148,7 @@
 | *Data source for dropdown list:* | Retrieve list items for my service |
 | | |
 | **Description value** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_description_value.png) ]** |
-| *Label:*                         | Description account value |
+| *Label:*                         | Description value |
 | *Description:*                   | Value to compare the mutation description with |
 | *Key name:*                      | description_value |
 | *Input type:*                    | Text input |
