@@ -213,7 +213,7 @@ You can add the following ingredients:
 | *Slug:*    | account |
 | *Note:*    | IBAN of the source account (same as selected) |
 | *Type:*    | String |
-| *Example:* | NL42BANK0123456789 |
+| *Example:* | NL42BUNQ2013456789 |
 | | |
 | **CounterpartyAccount** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_counterparty_account.png) ]** |
 | *Name:*    | CounterpartyAccount |
