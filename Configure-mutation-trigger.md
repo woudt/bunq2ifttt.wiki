@@ -248,15 +248,18 @@ You can add the following ingredients:
 These are completely optional. Here are some suggestions:
 
 Mobile push notifications:
-* Received {{Amount}} from {{CounterpartyAccount}}
+* Received `{{Amount}} from {{CounterpartyAccount}}`
 
 Short message:
-* Received {{Amount}} from {{CounterpartyAccount}}
+* Received `{{Amount}} from {{CounterpartyAccount}}`
 
 Long post:
-* **Post title:** bunq mutation
-* **Post body:** Created: {{CreatedAt}}<br>Type: {{Type}}<br>Account: {{Account}}<br>Amount: {{Amount}}<br>Balance after mutation: {{Balance}}<br>Counterparty account: {{CounterpartyAccount}}<br>Counterparty name: {{CounterpartyName}}<br>Description: {{Description}}
+* **Post title:** `bunq mutation`
+* **Post body:** `Created: {{CreatedAt}}<br>Type: {{Type}}<br>Account: {{Account}}<br>Amount: {{Amount}}<br>Balance after mutation: {{Balance}}<br>Counterparty account: {{CounterpartyAccount}}<br>Counterparty name: {{CounterpartyName}}<br>Description: {{Description}}`
 
 Spreadsheet:
-* **Spreadsheet name:** bunq_mutations_{{Account}}
-* **Formatted row:** {{Account}}|||{{CreatedAt}}|||{{Date}}|||{{Type}}|||{{Amount}}|||{{Balance}}|||{{CounterpartyAccount}}|||{{CounterpartyName}}|||{{Description}}|||{{PaymentId}}
+* **Spreadsheet name:** `bunq_mutations_{{Account}}`
+* **Formatted row:** `{{Account}}|||{{CreatedAt}}|||{{Date}}|||{{Type}}|||{{Amount}}|||{{Balance}}|||{{CounterpartyAccount}}|||{{CounterpartyName}}|||{{Description}}|||{{PaymentId}}`
+
+## 6. FInally
+
