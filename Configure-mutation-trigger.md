@@ -1,3 +1,5 @@
+## 1. Create new trigger
+
 ## 2. Trigger fields
 
 | Account | [ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_field_account.png) ] |
@@ -165,3 +167,80 @@
 | *Description:*                   | Second value to compare the mutation description with |
 | *Key name:*                      | description_value_2 |
 | *Input type:*                    | Text input |
+
+## 3. Verbiage
+
+It doesn't really matter what you put here. A suggestion is to use:
+- bunq account {{fields.account.label}} receives a {{fields.type.label}} mutation
+
+## 4. Ingredients
+
+By default there already is a 'CreatedAt' ingredient. 
+
+You can add the following ingredients:
+
+| Date| [ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_date.png) ] |
+|:-----------|:------|
+| *Name:*    | Date |
+| *Slug:*    | date |
+| *Note:*    | The transaction date in YYYY-MM-DD format |
+| *Type:*    | String |
+| *Example:* | 2018-12-31 |
+| | |
+| **Type** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_type.png) ]** |
+| *Name:*    | Type |
+| *Slug:*    | type |
+| *Note:*    | Mutation type |
+| *Type:*    | String |
+| *Example:* | IDEAL |
+| | |
+| **Amount** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_amount.png) ]** |
+| *Name:*    | Amount |
+| *Slug:*    | amount |
+| *Note:*    | The amount of the mutation |
+| *Type:*    | String |
+| *Example:* | -10.00 |
+| | |
+| **Balance** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_balance.png) ]** |
+| *Name:*    | Balance |
+| *Slug:*    | balance |
+| *Note:*    | The balance after the mutation |
+| *Type:*    | String |
+| *Example:* | 175.23 |
+| | |
+| **Account** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_account.png) ]** |
+| *Name:*    | Account |
+| *Slug:*    | account |
+| *Note:*    | IBAN of the source account (same as selected) |
+| *Type:*    | String |
+| *Example:* | NL42BANK0123456789 |
+| | |
+| **CounterpartyAccount** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_counterparty_account.png) ]** |
+| *Name:*    | CounterpartyAccount |
+| *Slug:*    | counterparty_account |
+| *Note:*    | IBAN of the counterparty |
+| *Type:*    | String |
+| *Example:* | NL42BANK0123456789 |
+| | |
+| **CounterpartyName** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_counterparty_name.png) ]** |
+| *Name:*    | CounterpartyName |
+| *Slug:*    | counterparty_name |
+| *Note:*    | Name of the counterparty |
+| *Type:*    | String |
+| *Example:* | Acme Inc. |
+| | |
+| **Description** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_description.png) ]** |
+| *Name:*    | Description |
+| *Slug:*    | description |
+| *Note:*    | Description delivered with the mutation |
+| *Type:*    | String |
+| *Example:* | Invoice 12345 |
+| | |
+| **PaymentId** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_payment_id.png) ]** |
+| *Name:*    | PaymentId |
+| *Slug:*    | payment_id |
+| *Note:*    | Unique payment identifier |
+| *Type:*    | String |
+| *Example:* | 123e4567-e89b-12d3-a456-426655440000 |
+
+## 5. Applet templates
