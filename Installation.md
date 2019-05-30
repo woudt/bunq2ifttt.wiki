@@ -162,7 +162,7 @@ The output should look something like:
 
     Beginning deployment of service [default]...
     #============================================================#
-    #= Uploading 16 files to Google Cloud Storage               =#
+    #= Uploading 15 files to Google Cloud Storage               =#
     #============================================================#
     File upload done.
     Updating service [default]...done.
