@@ -66,7 +66,7 @@ The following are all possible ingredients. You can add them all (highly suggest
 |:-----------|:------|
 | *Name:*    | Account |
 | *Slug:*    | account |
-| *Note:*    | IBAN of the account that triggered the balance trigger |
+| *Note:*    | IBAN of your account on which this balance trigger works |
 | *Type:*    | String |
 | *Example:* | NL42BUNQ2013456789 |
 | | |
