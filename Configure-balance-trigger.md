@@ -6,7 +6,7 @@ This is a trigger that fires when a balance reaches a condition. You can set man
 
 In IFTTT platform, go to API -> Triggers and click on the New trigger button. You can then enter the following details:
 - **Name:** `bunq balance` (can be changed to anything you like)
-- **Description:** This trigger fires when a balance on an account reaches certain conditions.` (can be changed to anything you like)
+- **Description:** `This trigger fires when a balance on an account reaches certain conditions.` (can be changed to anything you like)
 - **Endpoint:** choose API and use `bunq_balance` in the URL. Note: this must match exactly!
 
 See [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_balance_create.png).
