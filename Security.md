@@ -13,6 +13,8 @@ You can also use the following decision flowchart to see which model you should 
 
 ![security model decision flowchart](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/security_decision.png)
 
+A note on external payments: allowing bunq2IFTTT to directly make external payments is dangerous. Not only can someone with access to your IFTTT account make any payments he/she wants, also if someone has access to your google account, he/she can find the IFTTT key and use it to get full access to all your accounts and other functions!
+
 
 ## How does master/slave mode work?
 
