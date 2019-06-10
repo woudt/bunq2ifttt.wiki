@@ -1,1 +1,38 @@
-TODO
+## Which security model do I choose?
+
+Depending on which triggers and actions you need, the following table list which security model supports which triggers and actions:
+
+|Setup                                  |mutation|balance|request|internal payment|draft payment|external payment|
+|:--------------------------------------|:------:|:-----:|:-----:|:--------------:|:-----------:|:--------------:|
+|master: nothing, slave: API key        |  yes   |  yes  |  yes  |       --       |     --      |       --       |
+|master: OAuth, no slave                |  --    |  --   |  --   |       yes      |     yes     |       --       |
+|master: OAuth, slave: API key          |  yes   |  yes  |  yes  |       yes      |     yes     |       --       |
+|master: API key, no slave **(DANGER!)**|  yes   |  yes  |  yes  |       yes      |     yes     |       yes      |
+
+You can also use the following decision flowchart to see which model you should choose. Note that you can always change the security model later, so if you don't need a certain trigger/action yet, simply answer 'no' now.
+
+![security model decision flowchart](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/security_decision.png)
+
+
+## How does master/slave mode work?
+
+If your security model contains a master and a slave, here it how it works:
+
+Because callbacks can only be set with an API key, but is not needed to receive callbacks or to initiate internal and draft payments, it is good security practice to not put your API key in your main (master) instance of bunq2IFTTT. Instead you create a second (slave) installation (e.g. on your own PC) where you use an API key to set the callbacks to the main instance.
+
+How this works is shown in the following picture:
+
+![master/slave security model](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/security_model.png)
+
+The following steps are followed:
+1. Once the API key is loaded, the local instance retrieves a list of accounts
+2. Via the webinterface on the local instance you set callbacks for mutations and/or requests on individual accounts
+3. The local instance sends the account information to the master instance
+4. Bunq sends any callbacks to your master instance, without the need for any credentials in your master instance
+
+
+## Delete your database from the slave after you're done!
+
+Once you are done setting the callbacks, the safest approach is to delete your API key in your slave instance. To do this, delete the `db` directory in your bunq2IFTTT `app` directory.
+
+Note: you cannot delete the API key in the bunq app, as this removes the callbacks. But if you delete your local copy, and make sure there are no backups lying around, you are safe against someone abusing this key. If you need to change your callbacks later, you can always remove the old API key in the bunq app, generate a new API key and set all callbacks again.
