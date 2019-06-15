@@ -25,16 +25,16 @@ Once the action is created, you need to add the following action fields:
 | *Action field type:*    | Text input / Other / none of the above |
 | | |
 | **Source account** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_payment_source_account.png) ]** |
-| *Label:*                | Source account|
+| *Label:*                | Source account |
 | *Optional helper text:* | IBAN of the account to transfer money from |
-| *Key name:*             | source_account|
+| *Key name:*             | source_account |
 | *Required:*             | yes (This action field is required for Applets to work) |
 | *Action field type:*    | Dropdown list / Retrieve list items from my service |
 | | |
 | **Target account** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_payment_target_account_dropdown.png) ]** |
-| *Label:*                | Target account|
+| *Label:*                | Target account |
 | *Optional helper text:* | IBAN of the account to transfer money to |
-| *Key name:*             | target_account|
+| *Key name:*             | target_account |
 | *Required:*             | yes (This action field is required for Applets to work) |
 | *Action field type:*    | Dropdown list / Retrieve list items from my service |
 | | |
@@ -49,4 +49,4 @@ Once the action is created, you need to add the following action fields:
 
 Once you are done, the result should look something like this [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_internal_payment_result.png)
 
-Go to API -> Endpoint tests and click on the 'Begin test' button. In case all results are green: congratulations, you configured the internal payment trigger correctly! 
+Go to API -> Endpoint tests and click on the 'Begin test' button. In case all results are green: congratulations, you configured the internal payment action correctly! 
