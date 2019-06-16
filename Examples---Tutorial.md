@@ -1,6 +1,6 @@
-## Examples / Tutorial
-
 Below are some examples of what you can do with bunq2IFTTT. They start simple, but at the bottom are some more complex examples where arithmetic is used to determine the amount to transfer. Therefore these examples also serve as a tutorial, explaining the different things you can do with bunq2IFTTT.
+
+![Overview of examples in IFTTT](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/bunq2ifttt_examples.png)
 
 ### Receive an email for every mutation
 
