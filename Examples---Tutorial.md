@@ -54,7 +54,7 @@ Let's say that you want to give your kid pocket money every week. We will create
 - from your bunq service, use the 'bunq draft payment' action
 - fill in amount, your and your kids account details and a description
 
-For a complete result, see the [screenshot](https://github.com/woudt/bunq2ifttt/blob/master/media/example_pocket_money.png)
+For a complete result, see the [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/example_pocket_money.png)
 
 Now every Sunday at 6PM, you will receive a notification in your bunq app to approve a payment to your kid!
 
@@ -99,7 +99,7 @@ The way I handle requests is that I always approve them by hand. I also use a se
   - Target name: your name
   - Description: use anything you want, I use the CounterpartyName ingredient, so I know what the money is for
 
-For a complete result, see the [screenshot](https://github.com/woudt/bunq2ifttt/blob/master/media/example_request_draft.png)
+For a complete result, see the [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/example_request_draft.png)
 
 
 ### Advanced: auto-save 5 percent of every card payment
