@@ -146,8 +146,8 @@ Again, this requires you to create a private applet on IFTTT platform:
 - Set the amount to 'Set by you' and enter the amount '0'
 - Then go back to filter code, and add the following (note: replace BunqAcme with your service name):
 ```
-BunqEdwin.bunqInternalPayment.setAmount(String(
-  Math.round(parseFloat(BunqEdwin.bunqMutation.Amount) / 1.21 * 21) / 100
+BunqAcme.bunqInternalPayment.setAmount(String(
+  Math.round(parseFloat(BunqAcme.bunqMutation.Amount) / 1.21 * 21) / 100
 ))
 ```
 
@@ -158,3 +158,14 @@ The next step is to use the applet:
 Some screenshots are also available to see if you did it right:
 - [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/example_vat_platform.png) of the private applet on IFTTT platform
 - [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/example_vat_applet.png) of the resulting enabled applet
+
+
+### Extra: real-time import of bunq transactions in YNAB
+
+The power of IFTTT is to connect different services with each other. 
+
+By using another private service - IFTTT2YNAB - you can easily create an importing mechanism for transactions into YNAB (You Need A Budget), by connecting the bunq mutation trigger with the ynab create transaction action.
+
+See https://github.com/woudt/ifttt2ynab
+
+![IFTTT2YNAB](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/example_ynab.png)
