@@ -10,4 +10,4 @@ More reading:
 - [[Security model|Security]] (IMPORTANT: READ THIS FIRST BEFORE INSTALLATION)
 - [[Installation instructions|Installation]]
 - [[Configure IFTTT and bunq2IFTTT|Configure]]
-- [[Examples of applets / Tutorial|Examples and Tutorial]]
+- [[Examples of applets / tutorial|Examples and Tutorial]]
