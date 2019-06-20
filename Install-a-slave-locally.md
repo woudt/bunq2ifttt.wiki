@@ -75,7 +75,15 @@ And on macOS/Linux/Unix:
     (env) yourname@host:~/projects/bunq2ifttt $
 
 
-## Step 3. Check if you can run bunq2ifttt locally
+## Step 3. Install dependencies
+
+To install the libraries you need, run the following command:
+
+    pip install -r app/requirements.txt
+
+Also, again please make sure you have python 3.6 or higher installed, as bunq2IFTTT relies on some internal libraries within python itself that are not available in lower versions.
+
+## Step 4. Check if you can run bunq2ifttt locally
 
 Now, in order to see if your python environment is installed correctly, run the following commands in your bunq2ifttt project directory:
 
