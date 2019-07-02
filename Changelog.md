@@ -16,6 +16,8 @@ You may want to clean up your database after this fix. It won't harm if you don'
    - trigger_mutation
    - trigger_request
 
+If you run it not on google, the list just above are the directories you want to keep in your db/ directory. Anything else (starting with mutation_, balance_ or request_ followed by random digits/letters) you can delete.
+
 ## 2019-07-01
 
 Fixed an issue when multiple instances of bunq2IFTTT tried to call bunq at the same time. The fix is to allow only a maximum of one instance running at the same time, effectively disabling automatic scaling. Since there will only be very short bursts of traffic to bunq2IFTTT, this should not pose any issues.
