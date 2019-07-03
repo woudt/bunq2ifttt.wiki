@@ -26,6 +26,7 @@ A note on external payments: allowing bunq2IFTTT to directly make external payme
 
 Instead, consider using internal payments for payments between your accounts and/or draft payments (which you need to approve in the bunq app). Both of these only need OAuth level security, which means that if your IFTTT or Google account is hacked you don't loose any money.
 
+Also note that external payments are disabled by default, see [[Configure external payment action]] and need a source code change to enable it. This is however merely a precaution, because if you use the API key in your master instance, you are still at risk to loose all your money if your API key gets compromised, even if this function is still disabled or only enabled for select accounts!
 
 ## How does master/slave mode work?
 
