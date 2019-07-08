@@ -1,3 +1,7 @@
+## 2019-07-08
+
+The previous update introduced some bugs with balance and request triggers. They have been fixed now.
+
 ## 2019-07-02
 
 Reduced the number of datastore calls with a factor of approximately 25. This should help you stay within your datastore quota.
