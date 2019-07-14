@@ -1,3 +1,7 @@
+## 2019-07-14
+
+More bugfixes, notably updating OAuth/API keys works again.
+
 ## 2019-07-08
 
 The previous update introduced some bugs with balance and request triggers. They have been fixed now.
