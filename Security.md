@@ -11,12 +11,12 @@ If you use another cloud provider for hosting bunq2IFTTT instead of Google App E
 
 Depending on which triggers and actions you need, the following table list which security model supports which triggers and actions:
 
-|Setup                                  |mutation|balance|request|internal payment|draft payment|external payment|
-|:--------------------------------------|:------:|:-----:|:-----:|:--------------:|:-----------:|:--------------:|
-|master: nothing, slave: API key        |  yes   |  yes  |  yes  |       --       |     --      |       --       |
-|master: OAuth, no slave                |  --    |  --   |  --   |       yes      |     yes     |       --       |
-|master: OAuth, slave: API key          |  yes   |  yes  |  yes  |       yes      |     yes     |       --       |
-|master: API key, no slave **(DANGER!)**|  yes   |  yes  |  yes  |       yes      |     yes     |       yes      |
+|Setup                                  |mutation|balance|request|internal payment|draft payment|external payment|change card account|
+|:--------------------------------------|:------:|:-----:|:-----:|:--------------:|:-----------:|:--------------:|:-------------------:
+|master: nothing, slave: API key        |  yes   |  yes  |  yes  |       --       |     --      |       --       |         --          |
+|master: OAuth, no slave                |  --    |  --   |  --   |       yes      |     yes     |       --       |         yes         |
+|master: OAuth, slave: API key          |  yes   |  yes  |  yes  |       yes      |     yes     |       --       |         yes         |
+|master: API key, no slave **(DANGER!)**|  yes   |  yes  |  yes  |       yes      |     yes     |       yes      |         yes         |
 
 You can also use the following decision flowchart to see which model you should choose. Note that you can always change the security model later, so if you don't need a certain trigger/action yet, simply answer 'no' now.
 
