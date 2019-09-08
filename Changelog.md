@@ -1,3 +1,9 @@
+## 2019-09-08
+
+Not a real update, but just noting that on the previous update (2019-07-14) I forgot to mention a complete new feature:
+
+A new action has been added to change the primary account for a card. See [[Configure change card account action]]
+
 ## 2019-07-14
 
 More bugfixes, notably updating OAuth/API keys works again.
