@@ -8,7 +8,7 @@ Features are:
 * Security oriented, using OAuth where possible and by separating higher access in master/slave mode
 
 More reading:
-- [[Security model|Security]] (IMPORTANT: READ THIS FIRST BEFORE INSTALLATION)
+- [[Security model|Security]]
 - [[Installation instructions|Installation]]
 - [[Configure IFTTT and bunq2IFTTT|Configure]]
 - [[Examples of applets / tutorial|Examples and Tutorial]]
