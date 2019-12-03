@@ -23,7 +23,7 @@ Once the trigger had been created, the first step is to define all trigger field
 ## 3. Verbiage
 
 It doesn't really matter what you put here. A suggestion is to use:
-- `bunq account {{fields.account.label}} receives a {{fields.type.label}} mutation`
+- `the bunq OAuth connection expires in {{fields.hours}} hours`
 
 ## 4. Ingredients
 
@@ -40,4 +40,4 @@ There is one additional ingredient, which you can add (highly suggested), but fe
 
 ## 5. FInally
 
-Once you are done, go to API -> Endpoint tests and click on the 'Begin test' button. In case all results are green: congratulations, you configured the mutation trigger correctly! 
+Once you are done, go to API -> Endpoint tests and click on the 'Begin test' button. In case all results are green: congratulations, you configured the oauth expires trigger correctly! 
