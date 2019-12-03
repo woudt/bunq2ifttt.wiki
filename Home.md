@@ -5,7 +5,7 @@ Features are:
 * Real time triggers on mutations, balances and incoming requests
 * The ability to make (draft) payments
 * Change the account connected to a (physical) card
-* Security oriented, using OAuth where possible and by separating higher access in master/slave mode
+* Allowing (almost) everything via OAuth, which is a lot more secure than using an API key
 
 More reading:
 - [[Security model|Security]]
