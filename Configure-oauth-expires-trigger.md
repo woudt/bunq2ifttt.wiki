@@ -1,6 +1,8 @@
 ## Introduction
 
-This is a trigger that fires when the OAuth connection expires in a given number of hours. This can be very useful to ensure you renew your OAuth connection in time before your triggers and actions stop working, e.g. by sending you a notification or email at certain intervals. Please note that OAuth connections expire after 90 days, so you need to renew the connection before that.
+OAuth connections expire after 90 days. This is a trigger that fires when the OAuth connection expires in a given number of hours. This can be very useful to ensure you renew your OAuth connection in time before your triggers and actions stop working, e.g. by sending you a notification or email at certain intervals. 
+
+Note: due to the way this trigger is implemented, it will not be triggered at exactly the given time. Instead it will be triggered the first time IFTTT checks the trigger after the deadline has passed, which could be up to two hours later. Make sure therefore you don't set the trigger too close to the expiry time.
 
 ## 1. Create new trigger
 
