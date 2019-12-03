@@ -1,6 +1,6 @@
 ## Introduction
 
-Note: if you are installing bunq2IFTTT for the first time, please ignore this page and go to the [[Installation]] page.
+Note: if you are installing bunq2IFTTT for the first time, please ignore this page and go to the [[Home]] page.
 
 In a previous version of bunq2IFTTT, a more complicated security model was used because the bunq API did not allow real time notifications with OAuth. Since that has been changed, bunq2IFTTT has been updated and simplified. This page describes how to migrate from the old to the new situation.
 
