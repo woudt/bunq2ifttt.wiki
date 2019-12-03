@@ -12,3 +12,5 @@ More reading:
 - [[Installation instructions|Installation]]
 - [[Configure IFTTT and bunq2IFTTT|Configure]]
 - [[Examples of applets / tutorial|Examples and Tutorial]]
+
+Note, if you installed a previous version with a slave, please read the [[Migration instructions|Migration master slave installation]]
