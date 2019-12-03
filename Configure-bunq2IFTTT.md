@@ -92,9 +92,7 @@ First open the bunq app, and go to your profile:
    Select the option to copy it to your clipboard.
    [ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/mobile_apikey_reveal.jpg) ]
 
-Next, open bunq2IFTTT on your mobile device. You will need to find the IP
-address of the machine you installed it on, e.g. http://192.168.1.2:18000/
-Once you found it:
+Next, open bunq2IFTTT on your mobile device:
 1. Enter your password
 2. On the resulting screen, paste the API key you copied from the bunq
    app above. The text should look like 64 random characters.
