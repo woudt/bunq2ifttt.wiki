@@ -1,3 +1,10 @@
+## 2019-12-03 (release v2.0)
+
+Major update to bunq2IFTTT: the master/slave combination is no longer required as the bunq API has recently been changed to allow setting real time callbacks via OAuth.
+
+After updating, you will need to setup bunq2IFTTT again. See the following wiki page for instructions:
+[[Migration master slave installation]]
+
 ## 2019-09-08
 
 Not a real update, but just noting that on the previous update (2019-07-14) I forgot to mention a complete new feature:
