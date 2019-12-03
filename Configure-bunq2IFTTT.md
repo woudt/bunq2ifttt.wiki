@@ -34,10 +34,7 @@ level you need to setup.
 
 ### 4.1 Setup using OAuth
 
-If you need the 'internal payment' action or the 'draft payment' action on your
-master instance, you need to setup an OAuth key. You can skip this step if you
-only need mutation/balance/request triggers, as these will be set from your
-slave.
+Generally, this is the advised approach and it supports all triggers and actions, except the action to do a direct external payment (but draft payments are supported and are much safer!)
 
 First open the bunq app, and go to your profile:
 1. Click on the **Security & Settings** option 
@@ -76,18 +73,9 @@ Next, open bunq2IFTTT on your mobile device:
    shown to indicate success.
    [ [screenshot](https://github.com/woudt/bunq2ifttt/blob/master/media/mobile_web_complete2.jpg) ]
 
-### 4.2 Setup a slave
+### 4.2 Setup using API key
 
-If you need to setup mutation, balance or request triggers, you need to
-instruct bunq to put callbacks in place to your master instance. You do this
-using a locally installed slave instance. See [[Install a slave locally]].
-
-Note that you don't need a slave if you're only using payments.
-
-To switch to slave mode, you first need to setup your local instance with an
-API key.
-
-### 4.3 Setup using API key
+Note: this is VERY DANGEROUS. Please make sure to read the [[Security]] page first and ensure you know what you are doing!
 
 First open the bunq app, and go to your profile:
 1. Click on the **Security & Settings** option 
@@ -111,17 +99,6 @@ Once you found it:
 2. On the resulting screen, paste the API key you copied from the bunq
    app above. The text should look like 64 random characters.
 3. Click **Submit** and if all goes well, you are done!
-
-### 4.4 Configure slave mode
-
-Now, in bunq2IFTTT you will have the option **Switch to slave mode**, click it.
-
-You must then enter the URL of your master instance, e.g. 
-`https://yourprojectid.appspot.com/`
-
-Once that is done, you can set mutation/balance callbacks and request callbacks
-for your accounts. Note that the mutation and balance triggers share a common
-callback, so you only need to set it once per account.
 
 ## 5. Next step
 
