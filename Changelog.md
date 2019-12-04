@@ -1,3 +1,9 @@
+## 2019-12-04 (release v2.1)
+
+This release adds support to change the secondary account on a card. The 'change card account' action was changed with a new 'PIN Ordinal' action field.
+
+See [[Configure change card account action]]
+
 ## 2019-12-03 (release v2.0)
 
 Major update to bunq2IFTTT: the master/slave combination is no longer required as the bunq API has recently been changed to allow setting real time callbacks via OAuth.
