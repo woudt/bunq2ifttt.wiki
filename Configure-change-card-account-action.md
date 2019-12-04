@@ -16,12 +16,22 @@ See [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media
 
 Once the action is created, you need to add the following action fields:
 
+Note that the card and account fields are compulsory, but if you only every change the primary account of a card, the PIN Ordinal field can be left out.
+
 | Card | [ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_change_card_account_card.png) ] |
 |:------------------------|:-------|
 | *Label:*                | Card |
 | *Optional helper text:* | Select the card |
 | *Key name:*             | card |
 | *Required:*             | yes (This action field is required for Applets to work) |
+| *Action field type:*    | Dropdown list / Retrieve list items from my service |
+| | |
+| PIN Ordinal | (optional) |
+|:------------------------|:-------|
+| *Label:*                | PIN Ordinal |
+| *Optional helper text:* | Change the account for the primary of secondary PIN? |
+| *Key name:*             | pin_ordinal |
+| *Required:*             | no (This action field is optional) |
 | *Action field type:*    | Dropdown list / Retrieve list items from my service |
 | | |
 | **Account** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_change_card_account_account.png) ]** |
