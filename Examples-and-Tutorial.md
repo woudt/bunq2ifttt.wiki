@@ -153,7 +153,7 @@ BunqAcme.bunqInternalPayment.setAmount(String(
 
 The next step is to use the applet:
 - On the overview page of your private applet, click on 'Enable it on IFTTT'
-- Fill in all the details, e.g. select your accounts and select 'CARD_PAYMENT' as the type
+- Fill in all the details, e.g. select your accounts and select 'TRANSFER_REGULAR' and/or 'ONLINE' as the type and set the amount comparator to 'above' and amount value to '0' - all so it works only on incoming payments only
 
 Some screenshots are also available to see if you did it right:
 - [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/example_vat_platform.png) of the private applet on IFTTT platform
