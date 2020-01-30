@@ -1,3 +1,9 @@
+## 2020-01-40 (release v2.2)
+
+Follow the bunq API changes with regard to signing that were introduced at bunq update #13.
+
+**Everyone must upgrade before 28 April 2020**, as the old signing method will no longer work anymore.
+
 ## 2019-12-04 (release v2.1)
 
 This release adds support to change the secondary account on a card. The 'change card account' action was changed with a new 'PIN Ordinal' action field.
