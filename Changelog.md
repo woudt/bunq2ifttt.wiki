@@ -1,4 +1,4 @@
-## 2020-01-40 (release v2.2)
+## 2020-01-30 (release v2.2)
 
 Follow the bunq API changes with regard to signing that were introduced at bunq update #13.
 
