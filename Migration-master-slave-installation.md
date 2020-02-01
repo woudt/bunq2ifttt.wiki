@@ -4,6 +4,8 @@ Note: if you are installing bunq2IFTTT for the first time, please ignore this pa
 
 In a previous version of bunq2IFTTT, a more complicated security model was used because the bunq API did not allow real time notifications with OAuth. Since that has been changed, bunq2IFTTT has been updated and simplified. This page describes how to migrate from the old to the new situation.
 
+Note: before you start, first [[Upgrade]] your installation to the newest version.
+
 ## Step 1: delete the API key used for your slave
 
 Since this is no longer needed, you can delete the API key in the bunq app:
