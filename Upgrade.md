@@ -3,7 +3,12 @@ In these upgrade instructions, we will assume you have deployed the solution to 
 ## Step 1. Update your repository
 
 There are three options to download the new version:
-1. Use the clone or download button, and then click on 'download zip'. Extract de zip somewhere and go to the next step.
+1. Go to the [Releases page](https://github.com/woudt/bunq2ifttt/releases)
+   * Go to the newest release, and then under assets download 'Source code (zip)'
+   * Extract the ZIP file in a convenient location
+   
+Note: alternatively, you can also download a zip file using the 'Clone or download' button on the [Main page](https://github.com/woudt/bunq2ifttt)
+
 2. If you used 'git clone', but no longer have the directory, simply clone it again:
 
 ```
