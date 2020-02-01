@@ -14,5 +14,5 @@ More reading:
 - [[Examples of applets / tutorial|Examples and Tutorial]]
 
 If you are upgrading a previous installation, read:
-- The [[Upgrade]] instructions
+- The [[Upgrade instructions|Upgrade]]
 - If you installed a previous version with a slave, please read the [[Migration instructions|Migration master slave installation]]
