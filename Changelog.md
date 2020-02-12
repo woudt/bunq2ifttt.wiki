@@ -1,8 +1,14 @@
+## 2020-02-12 (release v2.3)
+
+New action: adds support for sending payment requests
+New feature: adds the account_name field to the mutation, balance and request triggers (this can come in handy e.g. when using ifttt2ynab)
+Bugfix: fix a problem where selecting multiple types at the same time didn't work
+
 ## 2020-01-30 (release v2.2)
 
 Follow the bunq API changes with regard to signing that were introduced at bunq update #13.
 
-**Everyone must upgrade before 28 April 2020**, as the old signing method will no longer work anymore.
+**Everyone must upgrade before 28 April 2020 to version 2.2 or higher**, as the old signing method will no longer work anymore.
 
 ## 2019-12-04 (release v2.1)
 
