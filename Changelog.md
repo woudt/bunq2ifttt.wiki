@@ -1,8 +1,9 @@
 ## 2020-02-12 (release v2.3)
 
-New action: adds support for sending payment requests
-New feature: adds the account_name field to the mutation, balance and request triggers (this can come in handy e.g. when using ifttt2ynab)
-Bugfix: fix a problem where selecting multiple types at the same time didn't work
+Several updates:
+- New action: adds support for sending payment requests
+- New feature: adds the account_name field to the mutation, balance and request triggers (this can come in handy e.g. when using ifttt2ynab)
+- Bugfix: fix a problem where selecting multiple types at the same time didn't work
 
 ## 2020-01-30 (release v2.2)
 
