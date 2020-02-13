@@ -6,9 +6,9 @@ This is an action that creates a draft payment that still needs to be confirmed 
 
 In IFTTT platform, go to API -> Actions and click on the New action button. You can then enter the following details:
 - **Name:** `bunq draft payment` (can be changed to anything you like)
-- **Description:** `This action will create a draft payment that still needs to be confirmed by the user for execution.` (can be changed to anything you like)
-- **Verbiage:** `create a draft payment` (can be changed to anything you like)
-- **Endpoint:** `bunq_draft_payment` Note: this must match exactly!
+- **Description:** `This action will send a payment request to someone.` (can be changed to anything you like)
+- **Verbiage:** `send a payment request` (can be changed to anything you like)
+- **Endpoint:** `bunq_request_inquiry` Note: this must match exactly!
 
 See [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_draft_payment_create.png)
 
@@ -52,8 +52,6 @@ Once the action is created, you need to add the following action fields:
 | *Required:*             | no (This action field is optional) |
 | *Action field type:*    | Text input / Title / Title of a blog post, email subject, or other short text |
 
-## 3. FInally
-
-Once you are done, the result should look something like this [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_draft_payment_result.png)
+## 3. Finally
 
 Go to API -> Endpoint tests and click on the 'Begin test' button. In case all results are green: congratulations, you configured the draft payment action correctly! 
