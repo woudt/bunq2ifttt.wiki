@@ -70,6 +70,13 @@ The following are all possible ingredients. You can add them all (highly suggest
 | *Type:*    | String |
 | *Example:* | NL42BUNQ2013456789 |
 | | |
+| **AccountName** |  |
+| *Name:*    | AccountName |
+| *Slug:*    | account_name |
+| *Note:*    | Name/description of your account |
+| *Type:*    | String |
+| *Example:* | Groceries account |
+| | |
 | **Balance** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_balance_ingredient_balance.png) ]** |
 | *Name:*    | Balance |
 | *Slug:*    | balance |
