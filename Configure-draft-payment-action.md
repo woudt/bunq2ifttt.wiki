@@ -52,7 +52,7 @@ Once the action is created, you need to add the following action fields:
 | *Required:*             | no (This action field is optional) |
 | *Action field type:*    | Text input / Title / Title of a blog post, email subject, or other short text |
 
-## 3. FInally
+## 3. Finally
 
 Once you are done, the result should look something like this [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_draft_payment_result.png)
 
