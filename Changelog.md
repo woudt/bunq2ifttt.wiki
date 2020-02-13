@@ -5,6 +5,10 @@ Several updates:
 - New feature: adds the account_name field to the mutation, balance and request triggers (this can come in handy e.g. when using ifttt2ynab)
 - Bugfix: fix a problem where selecting multiple types at the same time didn't work
 
+More info:
+- To use payment requests, go to [[Configure payment request action]]. Note that you have to update your accounts and/or set permissions in the bunq2IFTTT web gui before they will work!
+- For details on the new account_name field, see the [[mutation|Configure mutation trigger]], [[balance|Configure balance trigger]] or [[request|Configure request trigger]] trigger documentation. You can simply add these new fields via the IFTTT platform if you have already configured those triggers!
+
 ## 2020-01-30 (release v2.2)
 
 Follow the bunq API changes with regard to signing that were introduced at bunq update #13.
