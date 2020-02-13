@@ -10,4 +10,5 @@ Then set-up one or more of the following triggers and/or actions, depending your
 - [[Configure draft payment action]]
 - [[Configure external payment action]]
 - [[Configure change card account action]]
+- [[Configure payment request action]]
 - [[Configure oauth expires trigger]]
