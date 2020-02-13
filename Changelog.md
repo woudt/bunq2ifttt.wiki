@@ -1,3 +1,5 @@
+An overview of changes to bunq2IFTTT. If you want to upgrade, see the [[Upgrade]] instructions.
+
 ## 2020-02-12 (release v2.3)
 
 Several updates:
