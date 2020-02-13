@@ -43,3 +43,6 @@ Once the action is created, you need to add the following action fields:
 | *Required:*             | no (This action field is optional) |
 | *Action field type:*    | Text input / Title / Title of a blog post, email subject, or other short text |
 
+## 3. Finally
+
+Go to API -> Endpoint tests and click on the 'Begin test' button. In case all results are green: congratulations, you configured the draft payment action correctly! 
