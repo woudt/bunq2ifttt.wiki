@@ -70,7 +70,7 @@ The following are all possible ingredients. You can add them all (highly suggest
 | *Type:*    | String |
 | *Example:* | NL42BUNQ2013456789 |
 | | |
-| **AccountName** |  |
+| **AccountName** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_mutation_ingredient_accountname.png) ]** |
 | *Name:*    | AccountName |
 | *Slug:*    | account_name |
 | *Note:*    | Name/description of your account |
