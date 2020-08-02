@@ -1,5 +1,17 @@
 An overview of changes to bunq2IFTTT. If you want to upgrade, see the [[Upgrade]] instructions.
 
+## 2020-08-02 (release v2.4)
+
+Two new actions:
+- target balance (internal)
+- target balance (external)
+
+Both allow you to top up and/or skim an account to achieve a certain target balance.
+
+More info:
+- [[Configure target balance (internal) action]]
+- [[Configure target balance (external) action]]
+
 ## 2020-02-12 (release v2.3)
 
 Several updates:
