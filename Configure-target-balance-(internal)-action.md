@@ -5,7 +5,7 @@ This action allows you to maintain a certain balance on a given account, either 
 - skimming excess balance off the account to another account
 - or both of the above, depending on the balance
 
-This action can only be used if the other account is one of your bunq accounts as well. Use the target balance (external) action to achieve a similar effect with external accounts.
+This action can only be used if the other account is one of your bunq accounts as well. Use the [[target balance (external) action|Configure target balance (external) action]] to achieve a similar effect with external accounts.
 
 ## 1. Create new action
 
