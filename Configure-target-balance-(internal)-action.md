@@ -35,6 +35,34 @@ Once the action is created, you need to add the following action fields:
 | *Key name:*             | amount |
 | *Required:*             | yes (This action field is required for Applets to work) |
 | *Action field type:*    | Text input / Other / none of the above |
+| | |
+| **Other account** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_other_account.png) ]** |
+| *Label:*                | Other account |
+| *Optional helper text:* | Account to transfer money from/to |
+| *Key name:*             | other_account |
+| *Required:*             | yes (This action field is required for Applets to work) |
+| *Action field type:*    | Dropdown list / Retrieve list items from my service |
+| | |
+| **Direction** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_direction.png) ]** |
+| *Label:*                | Direction |
+| *Optional helper text:* | The direction of the flow of money to achieve to target balance |
+| *Key name:*             | direction |
+| *Required:*             | yes (This action field is required for Applets to work) |
+| *Action field type:*    | Dropdown list / Retrieve list items from my service |
+| | |
+| **Payment type** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_payment_type.png) ]** |
+| *Label:*                | Payment type |
+| *Optional helper text:* | Type of payment to create |
+| *Key name:*             | payment_type |
+| *Required:*             | yes (This action field is required for Applets to work) |
+| *Action field type:*    | Dropdown list / Retrieve list items from my service |
+| | |
+| **Description** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_description.png) ]** |
+| *Label:*                | Description |
+| *Optional helper text:* | Payment description |
+| *Key name:*             | description |
+| *Required:*             | no (This action field is optional) |
+| *Action field type:*    | Text input / Other / none of the above |
 
 ## 3. Verbiage
 
