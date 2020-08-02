@@ -35,6 +35,48 @@ Once the action is created, you need to add the following action fields:
 | *Key name:*             | amount |
 | *Required:*             | yes (This action field is required for Applets to work) |
 | *Action field type:*    | Text input / Other / none of the above |
+| | |
+| **Direction** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_direction.png) ]** |
+| *Label:*                | Direction |
+| *Optional helper text:* | The direction of the flow of money to achieve to target balance |
+| *Key name:*             | direction |
+| *Required:*             | yes (This action field is required for Applets to work) |
+| *Action field type:*    | Dropdown list / Retrieve list items from my service |
+| | |
+| **Payment account** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_payment_account.png) ]** |
+| *Label:*                | Payment account |
+| *Optional helper text:* | In case of skimming excess balance, send the money to this IBAN |
+| *Key name:*             | payment_account |
+| *Required:*             | no (This action field is optional) |
+| *Action field type:*    | Text input / Other / none of the above |
+| | |
+| **Payment name** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_payment_name.png) ]** |
+| *Label:*                | Payment name |
+| *Optional helper text:* | Name belonging to the payment account |
+| *Key name:*             | payment_name |
+| *Required:*             | no (This action field is optional) |
+| *Action field type:*    | Text input / Other / none of the above |
+| | |
+| **Payment description** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_payment_description.png) ]** |
+| *Label:*                | Payment description |
+| *Optional helper text:* | Description in case of sending a payment |
+| *Key name:*             | payment_description |
+| *Required:*             | no (This action field is optional) |
+| *Action field type:*    | Text input / Other / none of the above |
+| | |
+| **Request phone email IBAN** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_request_phone_email_iban.png) ]** |
+| *Label:*                | Request phone email IBAN |
+| *Optional helper text:* | For sending a top-up payment request, enter a phone number (starting with + and country code), email address or IBAN of the recipient |
+| *Key name:*             | request_phone_email_iban |
+| *Required:*             | no (This action field is optional) |
+| *Action field type:*    | Text input / Other / none of the above |
+| | |
+| **Request description** | **[ [screenshot](https://raw.githubusercontent.com/woudt/bunq2ifttt/master/media/ifttt_target_balance_field_request_description.png) ]** |
+| *Label:*                | Request description |
+| *Optional helper text:* | Description in case of sending a payment request |
+| *Key name:*             | request_description |
+| *Required:*             | no (This action field is optional) |
+| *Action field type:*    | Text input / Other / none of the above |
 
 ## 3. Verbiage
 
